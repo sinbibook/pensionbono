@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-17T08:30:04.961509997Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-18T03:57:16.020007382Z",
     "templateType": "trip_i",
     "propertyId": "0be3f9b9-816f-457a-99a9-d9ad9673d284",
     "homepageId": "01a1b9be-7e87-7054-bdf7-79e88d2536a8"
@@ -3159,7 +3159,7 @@
         }
       ],
       "footer": {
-        "calendarUrl": "https://www.bookingplay.co.kr/booking/1/7319",
+        "calendarUrl": "https://www.bookingplay.co.kr/partner/item/7319/calendar_list/",
         "ruralStayMark": null,
         "ruralStayMarks": [ ]
       }
